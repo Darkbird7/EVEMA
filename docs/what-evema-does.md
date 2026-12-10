@@ -38,7 +38,7 @@ EVEMA is a fan project. It is not made, endorsed or supported by Fenris Creation
 
 ### Tools tab
 
-- Keeps a list of community tools: a few built in (EVE-O Preview, Pyfa, EveLens, Priceall, SMT, PELD), plus any program you add yourself.
+- Keeps a list of community tools: a few built in (EVE-O Preview, Pyfa, EveLens, Priceall, SMT, PELD, WormholeSystems), plus any program you add yourself.
 - Finds where each one is installed, shows its version, and launches it when you click **Launch**. The tool runs as its own program, the same as if you had double-clicked it.
 - **Get latest** downloads a tool's newest release from its GitHub page, but only when you click, and only after showing you exactly what it will download. It checks the file's SHA-256 checksum against the one GitHub publishes and refuses the download if the two don't match or no checksum exists.
 - **Check for updates** compares the tools you have installed with their latest releases, only when you click.

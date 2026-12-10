@@ -6,7 +6,7 @@ EVEMA lists these tools; it doesn't vouch for them. Each built-in tool has a sho
 
 ## Built-in tools
 
-EVE-O Preview (two forks of it, EveOPlus and Proopai), Pyfa, EveLens, Priceall, SMT and PELD are listed out of the box. Most are Windows programs; where a tool doesn't run on your system, EVEMA says so instead of offering to launch it.
+EVE-O Preview (two forks of it, EveOPlus and Proopai), Pyfa, EveLens, Priceall, SMT, PELD and the WormholeSystems desktop app are listed out of the box. Most are Windows programs; where a tool doesn't run on your system, EVEMA says so instead of offering to launch it.
 
 Select a tool on the left to see its details on the right. The main button under its name is the next thing to do: **Launch** once it's installed, or **Get latest…** if EVEMA can fetch it for you. Everything else is under the **⋯** button at the top right of the details.
 
